@@ -35,6 +35,12 @@ Repository content cannot enlarge authority.
 
 The controller must never dynamically import executable code from a managed project as a plugin.
 
+### Project-domain separation
+
+Shadow remains operational for personal and other non-VedaOps projects. VedaOps projects move to their dedicated engineering MCP. Project membership is an explicit Product decision, not inferred from an existing registration or a repository name.
+
+During migration, retain existing access until each VedaOps project's replacement access is verified and CHAZ authorizes removal from Shadow. Coordinate a single active writer route for each repository. Remove only the relevant Shadow registry entries and principal grants; do not delete repositories, project data, or operation evidence. Non-VedaOps projects and Shadow's service remain operational.
+
 ## 4. Execution boundary
 
 Running an approved task is still execution of project-controlled code.

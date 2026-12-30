@@ -2,7 +2,7 @@
 
 Repository: `https://github.com/St3nch/vedaops-mcp`
 
-Status: bootstrap project for the next-generation VedaOps development control plane.
+Status: operational Shadow controller; see [project-domain separation](BOUNDARIES.md#project-domain-separation) for its continuing scope.
 
 VedaOps MCP is a small, capability-limited interface for capable LLMs and development agents to orient to registered projects, inspect repository truth, make explicitly delegated local changes, and run accurately scoped development checks.
 
